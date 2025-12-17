@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-12-13T17:19:26 IST" name="Default suite" finished-at="2025-12-13T17:20:03 IST" duration-ms="36677">
+    <groups>
+    </groups>
+    <test started-at="2025-12-13T17:19:26 IST" name="Default test" finished-at="2025-12-13T17:20:03 IST" duration-ms="36677">
+      <class name="ExtentRepotTest.BaseClass.ExtentReportForTestCase.Sample.Smaple">
+        <test-method is-config="true" signature="preCondition()[pri:0, instance:ExtentRepotTest.BaseClass.ExtentReportForTestCase.Sample.Smaple@175c2241]" started-at="2025-12-13T17:19:26 IST" name="preCondition" finished-at="2025-12-13T17:19:43 IST" duration-ms="16732" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- preCondition -->
+        <test-method signature="tc_001()[pri:0, instance:ExtentRepotTest.BaseClass.ExtentReportForTestCase.Sample.Smaple@175c2241]" started-at="2025-12-13T17:19:43 IST" name="tc_001" finished-at="2025-12-13T17:19:44 IST" duration-ms="761" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc_001 -->
+        <test-method is-config="true" signature="postCondition()[pri:0, instance:ExtentRepotTest.BaseClass.ExtentReportForTestCase.Sample.Smaple@175c2241]" started-at="2025-12-13T17:19:44 IST" name="postCondition" finished-at="2025-12-13T17:19:44 IST" duration-ms="293" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- postCondition -->
+        <test-method is-config="true" signature="preCondition()[pri:0, instance:ExtentRepotTest.BaseClass.ExtentReportForTestCase.Sample.Smaple@175c2241]" started-at="2025-12-13T17:19:44 IST" name="preCondition" finished-at="2025-12-13T17:19:52 IST" duration-ms="8486" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- preCondition -->
+        <test-method signature="tc_002()[pri:0, instance:ExtentRepotTest.BaseClass.ExtentReportForTestCase.Sample.Smaple@175c2241]" started-at="2025-12-13T17:19:52 IST" name="tc_002" finished-at="2025-12-13T17:19:53 IST" duration-ms="745" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc_002 -->
+        <test-method is-config="true" signature="postCondition()[pri:0, instance:ExtentRepotTest.BaseClass.ExtentReportForTestCase.Sample.Smaple@175c2241]" started-at="2025-12-13T17:19:53 IST" name="postCondition" finished-at="2025-12-13T17:19:53 IST" duration-ms="241" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- postCondition -->
+        <test-method is-config="true" signature="preCondition()[pri:0, instance:ExtentRepotTest.BaseClass.ExtentReportForTestCase.Sample.Smaple@175c2241]" started-at="2025-12-13T17:19:53 IST" name="preCondition" finished-at="2025-12-13T17:20:02 IST" duration-ms="8453" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- preCondition -->
+        <test-method signature="tc_003()[pri:0, instance:ExtentRepotTest.BaseClass.ExtentReportForTestCase.Sample.Smaple@175c2241]" started-at="2025-12-13T17:20:02 IST" name="tc_003" finished-at="2025-12-13T17:20:02 IST" duration-ms="614" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc_003 -->
+        <test-method is-config="true" signature="postCondition()[pri:0, instance:ExtentRepotTest.BaseClass.ExtentReportForTestCase.Sample.Smaple@175c2241]" started-at="2025-12-13T17:20:02 IST" name="postCondition" finished-at="2025-12-13T17:20:03 IST" duration-ms="258" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- postCondition -->
+      </class> <!-- ExtentRepotTest.BaseClass.ExtentReportForTestCase.Sample.Smaple -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
